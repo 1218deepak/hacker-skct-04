@@ -1,0 +1,24 @@
+{
+  "roll_number": "04",
+  "domain": "scanme.nmap.org",
+  "timestamp": "2026-03-29 13:25:31.139546",
+  "dns_records": {
+    "A": [
+      "45.33.32.156"
+    ],
+    "AAAA": [
+      "2600:3c01::f03c:91ff:fe18:bb2f"
+    ],
+    "MX": [],
+    "NS": [],
+    "TXT": [],
+    "CNAME": [],
+    "SOA": []
+  },
+  "zone_transfer": [
+    {
+      "status": "NS lookup failed \u2014 The DNS response does not contain an answer to the question: scanme.nmap.org. IN NS"
+    }
+  ],
+  "subdomains": []
+}

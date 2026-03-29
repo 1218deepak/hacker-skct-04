@@ -1,0 +1,140 @@
+{
+  "roll_number": "04",
+  "domain": "google.com",
+  "timestamp": "2026-03-29 13:25:43.903065",
+  "dns_records": {
+    "A": [
+      "142.251.221.206"
+    ],
+    "AAAA": [
+      "2404:6800:4007:834::200e"
+    ],
+    "MX": [
+      "10 smtp.google.com."
+    ],
+    "NS": [
+      "ns1.google.com.",
+      "ns4.google.com.",
+      "ns2.google.com.",
+      "ns3.google.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=wD8N7i1JTNTkezJ49swvWW48f8_9xveREV4oB-0Hf5o\"",
+      "\"MS=E4A68B9AB2BB9670BCE15412F62916164C0B20BB\"",
+      "\"docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e\"",
+      "\"onetrust-domain-verification=6d685f1d41a94696ad7ef771f68993e0\"",
+      "\"onetrust-domain-verification=0d477fe608074e6f9c12bca7826035cc\"",
+      "\"globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=\"",
+      "\"google-site-verification=TV9-DBe4R80X4v0M4U_bd_J9cpOJM0nikft0jAgjmsQ\"",
+      "\"google-site-verification=4ibFUgB-wXLQ_S7vsXVomSTVamuOXBiVAzpR5IZ87D0\"",
+      "\"facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95\"",
+      "\"v=spf1 include:_spf.google.com ~all\"",
+      "\"cisco-ci-domain-verification=47c38bc8c4b74b7233e9053220c1bbe76bcc1cd33c7acf7acd36cd6a5332004b\"",
+      "\"apple-domain-verification=30afIBcvSuDV2PLX\"",
+      "\"docusign=1b0a6754-49b1-4db5-8540-d2c12664b289\""
+    ],
+    "CNAME": [],
+    "SOA": [
+      "ns1.google.com. dns-admin.google.com. 890873404 900 900 1800 60"
+    ]
+  },
+  "zone_transfer": [
+    {
+      "nameserver": "ns4.google.com",
+      "status": "FAILED \u2014 No answer or RRset not for zone origin"
+    },
+    {
+      "nameserver": "ns2.google.com",
+      "status": "FAILED \u2014 No answer or RRset not for zone origin"
+    },
+    {
+      "nameserver": "ns3.google.com",
+      "status": "FAILED \u2014 No answer or RRset not for zone origin"
+    },
+    {
+      "nameserver": "ns1.google.com",
+      "status": "FAILED \u2014 No answer or RRset not for zone origin"
+    }
+  ],
+  "subdomains": [
+    {
+      "subdomain": "www.google.com",
+      "ips": [
+        "142.251.154.119",
+        "142.251.155.119",
+        "142.251.150.119",
+        "142.251.153.119",
+        "142.251.151.119",
+        "142.251.152.119",
+        "142.251.157.119",
+        "142.251.156.119"
+      ]
+    },
+    {
+      "subdomain": "mail.google.com",
+      "ips": [
+        "172.217.24.5"
+      ]
+    },
+    {
+      "subdomain": "smtp.google.com",
+      "ips": [
+        "172.253.158.26",
+        "172.253.158.27",
+        "142.250.4.26",
+        "142.250.4.27",
+        "64.233.170.26"
+      ]
+    },
+    {
+      "subdomain": "admin.google.com",
+      "ips": [
+        "142.250.182.78"
+      ]
+    },
+    {
+      "subdomain": "vpn.google.com",
+      "ips": [
+        "64.9.224.70",
+        "64.9.224.68",
+        "64.9.224.69"
+      ]
+    },
+    {
+      "subdomain": "api.google.com",
+      "ips": [
+        "142.250.193.164"
+      ]
+    },
+    {
+      "subdomain": "blog.google.com",
+      "ips": [
+        "142.251.43.233"
+      ]
+    },
+    {
+      "subdomain": "shop.google.com",
+      "ips": [
+        "74.125.24.92"
+      ]
+    },
+    {
+      "subdomain": "ns1.google.com",
+      "ips": [
+        "216.239.32.10"
+      ]
+    },
+    {
+      "subdomain": "ns2.google.com",
+      "ips": [
+        "216.239.34.10"
+      ]
+    },
+    {
+      "subdomain": "m.google.com",
+      "ips": [
+        "142.251.221.171"
+      ]
+    }
+  ]
+}
